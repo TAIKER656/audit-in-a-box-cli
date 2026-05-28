@@ -1,0 +1,39 @@
+{
+  "name": "audit-in-a-box",
+  "version": "0.1.0",
+  "description": "EU AI Act Article 26 deployer audit scoping — 60 seconds CLI. Free, local, no telemetry.",
+  "bin": {
+    "audit-in-a-box": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node test/run.js",
+    "start": "node bin/cli.js"
+  },
+  "keywords": [
+    "eu-ai-act",
+    "ai-act",
+    "compliance",
+    "audit",
+    "deployer",
+    "article-26",
+    "annex-iv",
+    "regulation",
+    "governance"
+  ],
+  "author": "Piotr Reder (TAIKER656)",
+  "license": "MIT",
+  "homepage": "https://eucomplyhub.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TAIKER656/audit-in-a-box-cli"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ]
+}

@@ -1,0 +1,6 @@
+node_modules/
+*.log
+.DS_Store
+*.tgz
+scope.md
+aiab_report.md
