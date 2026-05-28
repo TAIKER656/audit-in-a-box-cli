@@ -3,6 +3,10 @@
 Scope your EU AI Act **Article 26 deployer obligations** and the **Annex IV documents to demand from your provider** — in about 60 seconds, from your terminal.
 
 ```bash
+# Works today, straight from GitHub:
+npx github:TAIKER656/audit-in-a-box-cli
+
+# Short form — landing on npm shortly:
 npx audit-in-a-box
 ```
 
@@ -21,6 +25,8 @@ Most mid-market SaaS teams sign with an AI provider without knowing which parts 
 Every output is anchored to Regulation (EU) 2024/1689.
 
 ## Usage
+
+> Examples use the short `audit-in-a-box` form. Until it lands on npm, substitute `github:TAIKER656/audit-in-a-box-cli` (e.g. `npx github:TAIKER656/audit-in-a-box-cli --json`).
 
 ```bash
 # Interactive
